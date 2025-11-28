@@ -1,0 +1,7 @@
+[project]
+name = "diversity_moo"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["gurobipy", "numpy", "matplotlib", "pymoo", "pandas", "pytest"]
