@@ -42,5 +42,3 @@ From the project directory call `uv run src/pruning.py --fig-save-path {path_to_
 Other optional arguments:
 - ` --workers {n_workers}` to speed up computations by running up to `n_workers` copies of gurobi simultaneously.
 - ` --load` to load the data from `path_to_data_folder` instead of calculating it from scratch.
-
-# picking_representative_moo
